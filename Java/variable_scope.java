@@ -1,10 +1,19 @@
 public class variable_scope {
-    public static void main(String[] args) {
+    
+    static int x = 3;
 
-        int x = 1;
+
+    public static void main(String[] args) {
+    
+        int x = 1; 
+
+        System.out.println(x);
+
+        doSomething();
     }
-    static void main2() {
-        int x = 2; 
+    static void doSomething(){
+       
+        int x = 2; //Local Variable
 
         System.out.println(x);
     }
